@@ -4,6 +4,8 @@ Interaktive, deutschsprachige Lernseite zum Feistelnetzwerk des Data Encryption 
 
 [Simulation öffnen](https://ginux42.github.io/DESaster/)
 
+[Unterrichtsskript „DES einfach erklärt“ lesen oder drucken](https://ginux42.github.io/DESaster/des-einfach-erklaert.html)
+
 ## Einstieg für den Unterricht
 
 | Modus | Was Teilnehmer ausprobieren können |
